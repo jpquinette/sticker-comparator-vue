@@ -103,7 +103,7 @@
 
 h2 {
   margin: 1em auto;
-  padding: 0 2em;
+  /* padding: 0 2em; */
 }
 
 h3 {
